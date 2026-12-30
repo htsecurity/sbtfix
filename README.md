@@ -80,8 +80,9 @@ Requires **macOS 14 Sonoma or later**.
 
 1. Download `sbtfix.zip` from the [latest release](../../releases/latest) and unzip it.
 2. Move `sbtfix.app` to `/Applications`.
-3. The app isn't notarized, so macOS will block it the first time. Right-click the app, choose
-   **Open**, then click **Open** again. Or run:
+3. The app isn't notarized, so macOS will block it the first time. Try to open it once,
+   then go to **System Settings → Privacy & Security**, scroll down, click **Open Anyway**, and
+   click **Open** in the warning that comes back. Or run:
    ```sh
    xattr -dr com.apple.quarantine /Applications/sbtfix.app
    ```
