@@ -2,7 +2,7 @@
 ## Install
 
 1. Download **sbtfix.zip** below, unzip it, and move `sbtfix.app` to `/Applications`.
-2. The app isn't notarized, so the first time you open it, right-click it → **Open** → **Open**. Or run:
+2. The app isn't notarized, so macOS blocks it the first time. Try to open it once, then go to **System Settings → Privacy & Security**, scroll down, click **Open Anyway**, and click **Open** in the warning that comes back. Or run:
    ```sh
    xattr -dr com.apple.quarantine /Applications/sbtfix.app
    ```
