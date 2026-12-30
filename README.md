@@ -161,3 +161,5 @@ This is an unofficial project. It is not affiliated with, endorsed by, or sponso
 Group Corporation. "Sony", "WH-1000XM5" and related names are trademarks of their respective
 owners and are used here only to describe compatibility. The software is provided as-is, with
 no warranty. See [LICENSE](LICENSE).
+
+Made by [htsecurity](https://github.com/htsecurity). You'll find my other apps at [htsecurity.github.io](https://htsecurity.github.io/en/).
